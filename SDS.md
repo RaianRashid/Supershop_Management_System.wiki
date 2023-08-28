@@ -1,1 +1,1 @@
-Welcome to the Supershop_Management_System wiki!
+This is the SDS for Supershop Management System project
